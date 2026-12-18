@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: linkify-it-py
-  version: "2.2.1"
+  version: "2.2.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 76dbb86d1bc02155169817394dd69a10ea62629f60be8b95070b706c6f36173e
+  sha256: 974aaec3a48b5045aa8f3416aeb0b8f54a39582216a8ec761e0bd2f67b090286
 
 build:
   number: 0
